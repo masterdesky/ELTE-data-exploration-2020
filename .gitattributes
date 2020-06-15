@@ -1,6 +1,10 @@
 "Lecture 2/shapes/**" filter=lfs diff=lfs merge=lfs -text
+"Lecture 7/GlobalCO2emissions-orig.csv" filter=lfs diff=lfs merge=lfs -text
 "Lecture 7/Globalco2emissions.csv" filter=lfs diff=lfs merge=lfs -text
 "Lecture 7/test_page_for_REST_API.html" filter=lfs diff=lfs merge=lfs -text
+"Lecture 8/hrefs/elte_hrefs/hrefs_0" filter=lfs diff=lfs merge=lfs -text
+"Lecture 8/hrefs/wikipedia_hrefs/hrefs_0" filter=lfs diff=lfs merge=lfs -text
+"Lecture 8/hrefs/wikipedia_hrefs/hrefs_1" filter=lfs diff=lfs merge=lfs -text
 "Lecture 9/handout/bayer.png" filter=lfs diff=lfs merge=lfs -text
 "Lecture 9/handout/canon.png" filter=lfs diff=lfs merge=lfs -text
 "Lecture 9/handout/cie_blackbody.jpg" filter=lfs diff=lfs merge=lfs -text
